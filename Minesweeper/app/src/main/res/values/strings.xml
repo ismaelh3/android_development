@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Minesweeper</string>
+    <string name="minesweeper">Minesweeper 💣💥🧹</string>
+    <string name="try_field">🌱 Try Field</string>
+    <string name="place_flag">🚩 Place Flag</string>
+    <string name="reset_game">♻️ Reset Game</string>
+</resources>
